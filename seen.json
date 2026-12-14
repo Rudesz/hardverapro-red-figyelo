@@ -181,6 +181,13 @@
       "ok": true,
       "problems": [],
       "firstSeen": "2026-12-09T21:10:39.324Z"
+    },
+    "7849264": {
+      "title": "Seagate 10TB SkyHawk AI",
+      "priceFt": 62000,
+      "ok": true,
+      "problems": [],
+      "firstSeen": "2026-12-14T21:50:39.535Z"
     }
   }
 }
