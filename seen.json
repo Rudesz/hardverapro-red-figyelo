@@ -182,6 +182,15 @@
       "problems": [],
       "firstSeen": "2026-12-09T21:10:39.324Z"
     },
+    "7848299": {
+      "title": "Seagate BarraCuda 8TB HDD",
+      "priceFt": 50000,
+      "ok": false,
+      "problems": [
+        "asztali/SMR típus"
+      ],
+      "firstSeen": "2026-12-15T11:20:30.537Z"
+    },
     "7849264": {
       "title": "Seagate 10TB SkyHawk AI",
       "priceFt": 62000,
