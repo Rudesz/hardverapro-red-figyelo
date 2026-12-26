@@ -213,6 +213,15 @@
       "ok": true,
       "problems": [],
       "firstSeen": "2026-12-19T17:40:34.166Z"
+    },
+    "7865943": {
+      "title": "8 TB HDD WD80EFZX",
+      "priceFt": 30000,
+      "ok": false,
+      "problems": [
+        "hibás szektor: 14"
+      ],
+      "firstSeen": "2026-12-26T13:20:35.344Z"
     }
   }
 }
